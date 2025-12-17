@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Courier Route Optimization using Linear Programming
 
 This project implements a vehicle routing optimization system that handles multiple vehicles, multiple trips, and split deliveries using Linear Programming. It's designed to find the most efficient routes for delivering packages while considering vehicle capacities and delivery demands.
@@ -122,3 +123,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - PuLP for the Linear Programming solver
 - Any other acknowledgments you'd like to add
 
+=======
+# Optimizing-Delivery-Routes-for-Courier-Company-Using-LPP
+>>>>>>> a7dc5d5f9191d98da6bfa5f1ddc42bfab4ce842b
